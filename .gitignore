@@ -33,3 +33,7 @@ google-services.json
 
 # Android Profiling
 *.hprof
+*.pk8
+*.x509.pem
+assets/bin/
+uc-*/
